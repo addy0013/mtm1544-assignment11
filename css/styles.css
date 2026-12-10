@@ -219,6 +219,29 @@ form {
   margin-bottom: var(--space-xl);
 }
 
+form button {
+  padding: var(--space-sm) var(--space-md);
+  border: 0;
+  border-radius: 0.5rem;
+  background-color: var(--primary);
+  color: var(--neutral-light);
+  font-weight: 600;
+  margin: var(--space-sm) 0 0 0;
+  display: block;
+  margin-left: auto;
+  width: 100%;
+  max-width: 20rem;
+  cursor: pointer;
+  transition: background-color 200ms ease-out,
+              transform 200ms ease-out;
+}
+
+form button:hover,
+form button:focus-visible {
+  background-color: var(--accent-plum);
+  transform: translateY(-2px);
+}
+
 
 /* hiding skip link */
 /* changing px to rem */
