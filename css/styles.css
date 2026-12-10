@@ -86,6 +86,12 @@ p {
 
 a {
   color: var(--primary);
+  transition: color 200ms ease-out;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--accent-plum);
 }
 
 /*checked with WebAIM against background: 4.94:1*/
@@ -134,7 +140,8 @@ nav {
 
   }
 
-  a:hover {
+  a:hover,
+  a:focus-visible {
     text-decoration: underline;
     color: var(--accent-plum);
   }
@@ -144,8 +151,9 @@ nav {
 
 main {
   width: 100%;
+  /* max-width: 75rem; */
   margin-inline: auto;
-  padding: var(--space-md);
+  padding: var(--space-lg);
 }
 
 /* A10: fixing proximity in sections */
@@ -181,21 +189,33 @@ img {
 /* A10: fixing alignment in the form */
 form * {
   font: inherit;
+
 }
 
 
 form>div>label {
   display: block;
+  font-weight: 600;
+  margin-top: var(--space-sm);
+
 }
 
 /* Based on peer feedback: give form fields consistent widths */
-form input[type="text"], form input[type="email"], form select, form textarea {
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
   width: 100%;
-  max-width: 50rem;
+  padding: var(--space-sm);
+  border: 1px solid var(--primary);
+  border-radius: 0.5rem;
+  background-color: var(--neutral-light);
+  color: var(--neutral-dark);
 }
 
 /* Based on peer feedback: Separate the form from the following contact information */
 form {
+  max-width: 50rem;
   margin-bottom: var(--space-xl);
 }
 
@@ -244,7 +264,7 @@ form {
   border: 1px solid var(--secondary);
 }
 
-.faq details + details {
+.faq details+details {
   margin-top: var(--space-sm);
 }
 
