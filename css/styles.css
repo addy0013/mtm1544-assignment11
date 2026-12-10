@@ -227,6 +227,16 @@ form textarea {
   border-radius: 0.5rem;
   background-color: var(--neutral-light);
   color: var(--neutral-dark);
+  transition: border-color 200ms ease-out;
+}
+
+form input:hover,
+form input:focus-visible,
+form select:hover,
+form select:focus-visible,
+form textarea:hover,
+form textarea:focus-visible {
+  border-color: var(--accent-plum);
 }
 
 /* Based on peer feedback: Separate the form from the following contact information */
