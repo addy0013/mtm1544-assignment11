@@ -311,6 +311,12 @@ form button:focus-visible {
   cursor: pointer;
   font-weight: 700;
   color: var(--primary);
+  transition: color 200ms ease-out;
+}
+
+.faq summary:hover,
+.faq summary:focus-visible {
+  color: var(--accent-plum);
 }
 
 
